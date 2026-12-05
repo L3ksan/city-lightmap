@@ -1,0 +1,8 @@
+[package]
+name = "city-lightmap"
+version = "0.1.0"
+edition = "2021"
+description = "Prototype engine for modeling and visualizing urban lighting grids"
+license = "MIT"
+
+[dependencies]

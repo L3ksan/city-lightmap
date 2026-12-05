@@ -1,0 +1,4 @@
+/target/
+*.svg
+*.json
+Cargo.lock
